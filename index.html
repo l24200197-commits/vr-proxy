@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>vr-proxy · Práctica 3.3</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; color: #0f172a; }
+    code { background: #e2e8f0; padding: .1rem .35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Proxy inverso de la Práctica 3.3</h1>
+  <p>Este sitio no tiene interfaz. Solo reenvía <code>/api/*</code> por HTTPS hacia el servidor FastAPI (EC2 + Nginx), para que las páginas publicadas en GitHub Pages no tengan contenido mixto.</p>
+  <ul>
+    <li>Comprobación: <a href="/api/health"><code>/api/health</code></a> debe responder <code>{"status":"ok"}</code>.</li>
+    <li>Los WebSockets <strong>no</strong> pasan por aquí: el monitor se conecta directo por <code>wss://</code> al servidor.</li>
+    <li>No se guarda ningún dato ni token en este proyecto.</li>
+  </ul>
+</body>
+</html>
